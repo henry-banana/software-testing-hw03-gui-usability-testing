@@ -1,0 +1,127 @@
+{
+  "checked_at": "2026-11-10T22:46:31+07:00",
+  "source": "Read-only query of the HW03 study SQLite volume in the shop container",
+  "scope": "P01-P07 are matched to both forms. P08 and PILOT are outside the seven-form analysis.",
+  "orders": [
+    {
+      "session_id": "P01",
+      "order_id": 2,
+      "total_amount": 3900000,
+      "status": "pending",
+      "created_at_utc": "2026-11-10 14:18:25"
+    },
+    {
+      "session_id": "P02",
+      "order_id": 3,
+      "total_amount": 3900000,
+      "status": "pending",
+      "created_at_utc": "2026-11-10 14:37:56"
+    },
+    {
+      "session_id": "P03",
+      "order_id": 4,
+      "total_amount": 3900000,
+      "status": "pending",
+      "created_at_utc": "2026-11-10 14:57:05"
+    },
+    {
+      "session_id": "P04",
+      "order_id": 5,
+      "total_amount": 40000000,
+      "status": "pending",
+      "created_at_utc": "2026-11-10 15:08:50"
+    },
+    {
+      "session_id": "P05",
+      "order_id": 6,
+      "total_amount": 60000000,
+      "status": "pending",
+      "created_at_utc": "2026-11-10 15:20:48"
+    },
+    {
+      "session_id": "P06",
+      "order_id": 7,
+      "total_amount": 450000000,
+      "status": "pending",
+      "created_at_utc": "2026-11-10 15:28:39"
+    },
+    {
+      "session_id": "P07",
+      "order_id": 8,
+      "total_amount": 3900000,
+      "status": "pending",
+      "created_at_utc": "2026-11-10 15:46:06"
+    },
+    {
+      "session_id": "P08",
+      "order_id": null,
+      "total_amount": null,
+      "status": null,
+      "created_at_utc": null
+    },
+    {
+      "session_id": "PILOT",
+      "order_id": null,
+      "total_amount": null,
+      "status": null,
+      "created_at_utc": null
+    }
+  ],
+  "coupon_usage": [
+    {
+      "session_id": "P01",
+      "coupon": "VIP100",
+      "uses": 1
+    },
+    {
+      "session_id": "P02",
+      "coupon": "VIP100",
+      "uses": 1
+    },
+    {
+      "session_id": "P03",
+      "coupon": "VIP100",
+      "uses": 1
+    },
+    {
+      "session_id": "P04",
+      "coupon": "SAVE10",
+      "uses": 1
+    },
+    {
+      "session_id": "P05",
+      "coupon": "SAVE10",
+      "uses": 1
+    },
+    {
+      "session_id": "P06",
+      "coupon": "SAVE10",
+      "uses": 1
+    },
+    {
+      "session_id": "P07",
+      "coupon": "VIP100",
+      "uses": 1
+    }
+  ],
+  "fixture": [
+    {
+      "name": "Bàn phím cơ Keychron Q1",
+      "price": 4000000
+    }
+  ],
+  "coupons": [
+    {
+      "code": "SAVE10",
+      "type": "percent",
+      "discount_value": 10,
+      "min_order_amount": 300000
+    },
+    {
+      "code": "VIP100",
+      "type": "fixed",
+      "discount_value": 100000,
+      "min_order_amount": 300000
+    }
+  ]
+}
