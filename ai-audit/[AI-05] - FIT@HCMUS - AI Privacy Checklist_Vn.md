@@ -12,13 +12,15 @@
 
 ## 1. Trước khi dùng AI
 
-- [ ] Đã xác nhận Cấp độ AI cho bài tập này.
+- [x] Đã xác nhận Cấp độ AI cho bài tập này.
 
 - [ ] Dùng tài khoản Claude Pro tự chọn (không phải tài khoản cá nhân).
 
 - [ ] Đã đọc Thoả thuận AI của môn học.
 
-- [ ] Hiểu rõ artifact nào KHÔNG được sinh bằng AI.
+- [x] Hiểu rõ artifact nào KHÔNG được sinh bằng AI.
+
+Căn cứ mức sử dụng là đề HW03 mục 8 và mẫu AI-01. Codex là công cụ AI đã dùng. Mục tài khoản Claude Pro không áp dụng. Việc sinh viên đã đọc thỏa thuận được xác nhận qua ô của biểu mẫu.
 
 ## 2. Trong khi dùng AI
 
@@ -30,6 +32,8 @@
 
 - [ ] Đã ghi mọi prompt + phản hồi AI vào prompt_log.md có timestamp.
 
+Form 1 được xử lý cục bộ khi ghép mã và tạo bảng liên hệ. Hai workbook gốc và bảng liên hệ được lưu riêng. Hồ sơ Git dùng mã phiên và dữ liệu demo. Nhật ký giữ prompt, kết quả hoặc đường dẫn bằng chứng trong phạm vi truy xuất được.
+
 ## 3. Trước khi nộp bài
 
 - [ ] Mọi artifact AI sinh đã được gắn tag trong AI Audit Report.
@@ -38,13 +42,15 @@
 
 - [ ] Mọi code AI sinh đã được thực thi và test.
 
-- [ ] AI Critique 200–300 chữ đã có trong báo cáo.
+- [x] AI Critique 200–300 chữ đã có trong báo cáo.
 
-- [ ] Đoạn Mandatory Disclosure ở cuối báo cáo.
+- [x] Đoạn Mandatory Disclosure ở cuối báo cáo.
 
-- [ ] Đính kèm AI Use Disclosure Form.
+- [x] Đính kèm AI Use Disclosure Form.
 
 - [ ] Sẵn sàng cho vấn đáp ngẫu nhiên 5–7 phút tuần kế nộp bài.
+
+AI-02 ghi hiện vật được đối chiếu. Báo cáo có AI Critique, đoạn khai báo và AI-03. Các lượt chạy kỹ thuật và nguồn dữ liệu người tham gia được phân loại riêng. Chữ ký và các xác nhận cá nhân thuộc về sinh viên.
 
 ## 4. Cam đoan Cuối cùng
 
@@ -52,13 +58,13 @@
 
 ## Chữ ký
 
-| Họ tên sinh viên (in hoa): |                                        |
+| Họ tên sinh viên (in hoa): | TỐNG DƯƠNG THÁI HÒA |
 |----------------------------|----------------------------------------|
-| MSSV:                      |                                        |
-| Lớp / Khoá:                |                                        |
+| MSSV:                      | 23120262 |
+| Lớp / Khoá:                | Software Testing - CQ2023/3 |
 | Môn học:                   | CS423 / CSC13003 – Kiểm chứng Phần mềm |
-| Giảng viên:                |                                        |
-| Ngày:                      |                                        |
+| Giảng viên:                | Lam Quang Vu, Tran Duy Hoang, Tran Thi Bich Hanh, Truong Phuoc Loc và Ho Tuan Thanh |
+| Ngày:                      | 10/11/2026 |
 | Chữ ký:                    |                                        |
 
 ## Tham khảo

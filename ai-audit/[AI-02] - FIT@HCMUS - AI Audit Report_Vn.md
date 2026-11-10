@@ -14,13 +14,13 @@
 
 | Mục                              | Giá trị              |
 |----------------------------------|----------------------|
-| Họ tên sinh viên (in hoa):       |                      |
-| MSSV:                            |                      |
-| Lớp / Khoá:                      |                      |
-| Mã bài tập (ví dụ HW#00, HW#02): |                      |
-| Ngày làm bài:                    |                      |
-| Công cụ AI đã dùng:              |                      |
-| Công cụ AI đã dùng:              | [ ] Có [ ] Không |
+| Họ tên sinh viên (in hoa):       | TỐNG DƯƠNG THÁI HÒA |
+| MSSV:                            | 23120262 |
+| Lớp / Khoá:                      | Software Testing - CQ2023/3 |
+| Mã bài tập (ví dụ HW#00, HW#02): | HW03-AI |
+| Ngày làm bài:                    | 10/11/2026 |
+| Công cụ AI đã dùng:              | OpenAI Codex |
+| Công cụ AI đã dùng:              | [x] Có [ ] Không |
 
 ## 2. Hướng dẫn (đọc trước khi điền)
 
@@ -59,94 +59,74 @@
 </thead>
 <tbody>
 <tr class="odd">
-<td>Mẫu (italic) — thay trước khi nộp:</td>
-<td></td>
-<td></td>
-<td></td>
-<td></td>
-</tr>
-<tr class="even">
-<td>Tool: AI Tool (e.g., ChatGPT, Claude, Gemini)<br />
-Thời gian: 14:32 25/02/2026<br />
-Prompt:<br />
-"Sinh test case cho hàm parsePhoneNumberVN…"</td>
-<td>TC01: parsePhoneNumberVN("0912345678")<br />
-Kỳ vọng: {prefix:84, number:912345678, valid:true}<br />
-…</td>
+<td>Artifact #1. Gợi ý thiết kế C1<br />OpenAI Codex, 10/11/2026, UTC+07:00<br /><a href="AI-LOG.md#2026-11-10---đọc-đề-và-chuẩn-bị-repo-hw03">Đọc đề và chuẩn bị repo HW03</a></td>
+<td>Tách fixture và oracle theo màn hình. <a href="../checklist/c1-checklist.md">Thiết kế</a>.</td>
 <td>INCOMPLETE</td>
-<td>AI bỏ qua định dạng RFC 3966. ISTQB FL §4.3 Boundary Value Analysis yêu cầu test ranh giới định dạng.</td>
-<td>Thêm TC: parsePhoneNumberVN("+84-91-234-5678")<br />
-Kỳ vọng: {prefix:84, number:912345678, valid:true}</td>
-</tr>
-<tr class="odd">
-<td>Artifact #1</td>
-<td></td>
-<td></td>
-<td></td>
-<td></td>
+<td>Đề HW03 mục 6 yêu cầu bốn IA. Gợi ý ban đầu gộp cùng tiêu chí trên nhiều màn hình.</td>
+<td>Tách fixture và oracle theo màn hình.</td>
 </tr>
 <tr class="even">
-<td>Artifact #2</td>
-<td></td>
-<td></td>
-<td></td>
-<td></td>
+<td>Artifact #2. Câu chữ và nguồn 67 mục<br />OpenAI Codex, 10/11/2026, UTC+07:00<br /><a href="AI-LOG.md#2026-11-10---đính-chính-nguồn-các-mục-task-1">Đính chính nguồn các mục Task 1</a></td>
+<td>Ghi nhận 67 mục do sinh viên viết, 53 mục mở rộng so với gợi ý, 14 mục triển khai gợi ý. <a href="../checklist/GUI_Checklist.xlsx">Workbook</a>.</td>
+<td>INCOMPLETE</td>
+<td>Mục 6 yêu cầu phân biệt đóng góp của sinh viên với gợi ý AI. Cột Origin cũ dễ hiểu nhầm tác giả.</td>
+<td>Ghi nhận 67 mục do sinh viên viết, 53 mục mở rộng so với gợi ý, 14 mục triển khai gợi ý.</td>
 </tr>
 <tr class="odd">
-<td>Artifact #3</td>
-<td></td>
-<td></td>
-<td></td>
-<td></td>
+<td>Artifact #3. Runner GUI C1<br />OpenAI Codex, 10/11/2026, UTC+07:00<br /><a href="AI-LOG.md#2026-11-10---thực-thi-c1">Thực thi C1</a></td>
+<td>Dùng vị trí trong form và chạy lại ca Checkout. <a href="../evidence/execution/chrome.md">Log Chrome</a>.</td>
+<td>INCOMPLETE</td>
+<td>Fixture đăng nhập phải chạy trước khi đánh giá FR-08. Locator cũ giả định input kiểu password.</td>
+<td>Dùng vị trí trong form và chạy lại ca Checkout.</td>
 </tr>
 <tr class="even">
-<td>Artifact #4</td>
-<td></td>
-<td></td>
-<td></td>
-<td></td>
+<td>Artifact #4. Thống kê Chrome và Firefox<br />OpenAI Codex, 10/11/2026, UTC+07:00<br /><a href="AI-LOG.md#2026-11-10---thực-thi-c1">Thực thi C1</a></td>
+<td>Giữ hai tập kết quả khớp. <a href="../evidence/execution/chrome.json">Log Chrome</a> và <a href="../evidence/execution/firefox.json">Firefox</a>.</td>
+<td>VALID</td>
+<td>Đối chiếu 67 GUI-ID duy nhất ở hai lượt, mỗi lượt 31 Passed và 36 Failed.</td>
+<td>Giữ hai tập kết quả khớp.</td>
 </tr>
 <tr class="odd">
-<td>Artifact #5</td>
-<td></td>
-<td></td>
-<td></td>
-<td></td>
+<td>Artifact #5. Thực thi Chrome Android<br />OpenAI Codex, 10/11/2026, UTC+07:00<br /><a href="AI-LOG.md#2026-11-10---thực-thi-task-3-trên-chrome-android">Thực thi Task 3 trên Chrome Android</a></td>
+<td>Giữ dữ liệu gốc và đối chiếu lần chạy lại Passed trên cùng thiết bị. <a href="../evidence/execution/android-chrome.json">Log Android</a>.</td>
+<td>INCOMPLETE</td>
+<td>Mục 6 Task 3 yêu cầu môi trường thật. Lượt đầu GUI-015 timeout ở fixture, chưa có actual kiểm tra focus.</td>
+<td>Giữ dữ liệu gốc và đối chiếu lần chạy lại Passed trên cùng thiết bị.</td>
 </tr>
 <tr class="even">
-<td>Artifact #6</td>
-<td></td>
-<td></td>
-<td></td>
-<td></td>
+<td>Artifact #6. Truy vết lỗi trên repo nhóm<br />OpenAI Codex, 10/11/2026, UTC+07:00<br /><a href="AI-LOG.md#2026-11-10---đổi-nơi-theo-dõi-github-issues">Đổi nơi theo dõi GitHub Issues</a></td>
+<td>Dùng Issue nhóm làm đầu mối. <a href="../evidence/github-issues/README.md">Bằng chứng Issue</a>.</td>
+<td>VALID</td>
+<td>Đối chiếu điều kiện tái hiện, yêu cầu, Issue và ảnh. Kết quả có 19 Issue mới và 17 điều kiện đã có.</td>
+<td>Dùng Issue nhóm làm đầu mối.</td>
 </tr>
 <tr class="odd">
-<td>Artifact #7</td>
-<td></td>
-<td></td>
-<td></td>
-<td></td>
+<td>Artifact #7. Tính điểm SUS<br />OpenAI Codex, 10/11/2026, UTC+07:00<br /><a href="AI-LOG.md#2026-11-10---tổng-hợp-bằng-chứng-task-2">Tổng hợp bằng chứng Task 2</a></td>
+<td>Giữ P04 trong tập chính, công bố độ nhạy. <a href="../usability/analysis.md">Điểm và phương pháp</a>.</td>
+<td>VALID</td>
+<td>Brooke quy định đảo chiều câu chẵn và nhân 2,5. Đối chiếu 70 giá trị, không điền suy đoán dữ liệu thiếu.</td>
+<td>Giữ P04 trong tập chính, công bố độ nhạy.</td>
 </tr>
 <tr class="even">
-<td>Artifact #8</td>
-<td></td>
-<td></td>
-<td></td>
-<td></td>
+<td>Artifact #8. Đối chiếu đơn P07<br />OpenAI Codex, 10/11/2026, UTC+07:00<br /><a href="AI-LOG.md#2026-11-10---tổng-hợp-bằng-chứng-task-2">Tổng hợp bằng chứng Task 2</a></td>
+<td>Đọc lại theo xác nhận sinh viên, lưu đơn #8 và tách thời điểm phản hồi SUS. <a href="../evidence/usability/study-orders.json">Dữ liệu</a>.</td>
+<td>INCOMPLETE</td>
+<td>Một ảnh chụp SQLite trước khi có đơn không đại diện kết quả cuối của phiên.</td>
+<td>Đọc lại theo xác nhận sinh viên, lưu đơn #8 và tách thời điểm phản hồi SUS.</td>
 </tr>
 <tr class="odd">
-<td>Artifact #9</td>
-<td></td>
-<td></td>
-<td></td>
-<td></td>
+<td>Artifact #9. Skill và script chấm<br />OpenAI Codex, 10/11/2026, UTC+07:00<br /><a href="AI-LOG.md#2026-11-10---tổng-hợp-bằng-chứng-task-2">Tổng hợp bằng chứng Task 2</a></td>
+<td>Giữ hai skill và script kiểm. <a href="../.agents/skills/moderated-usability/SKILL.md">Skill usability</a>.</td>
+<td>VALID</td>
+<td>Script kiểm số phiên, giá trị và số câu, rồi khớp với điểm tính lại từ CSV.</td>
+<td>Giữ hai skill và script kiểm.</td>
 </tr>
 <tr class="even">
-<td>Artifact #10</td>
-<td></td>
-<td></td>
-<td></td>
-<td></td>
+<td>Artifact #10. Báo cáo tổng hợp<br />OpenAI Codex, 10/11/2026, UTC+07:00<br /><a href="AI-LOG.md#2026-11-10---hoàn-thiện-hồ-sơ-hw03">Hoàn thiện hồ sơ HW03</a></td>
+<td>Mở rộng phương pháp, kết quả, đối chiếu và giữ giới hạn của bằng chứng. <a href="../23120262_Report.md">Báo cáo</a>.</td>
+<td>INCOMPLETE</td>
+<td>Đề yêu cầu truy vết, giới hạn và công khai phần AI. Bản trước thiếu bảng đối chiếu và tự đánh giá.</td>
+<td>Mở rộng phương pháp, kết quả, đối chiếu và giữ giới hạn của bằng chứng.</td>
 </tr>
 </tbody>
 </table>
@@ -157,41 +137,37 @@ Tổng hợp verdict từ Mục 3 và điền vào bảng dưới.
 
 | Chỉ số                             | Số lượng | Tỉ lệ |
 |------------------------------------|----------|-------|
-| Tổng artifact AI sinh đã audit     |          |       |
-| VALID (đúng, dùng nguyên)          |          | %     |
-| INVALID (sai; loại bỏ)             |          | %     |
-| INCOMPLETE (chấp nhận sau khi sửa) |          | %     |
+| Tổng artifact AI sinh đã audit | 10 | 100% |
+| VALID (đúng, dùng nguyên) | 4 | 40% |
+| INVALID (sai; loại bỏ) | 0 | 0% |
+| INCOMPLETE (chấp nhận sau khi sửa) | 6 | 60% |
 
 ## 5. Kết luận — Khi nào nên / không nên dùng AI?
 
 Viết 80–150 chữ mô tả pattern quan sát được. AI mạnh ở đâu? AI sai ở đâu? Khuyến nghị của bạn cho việc dùng AI trong loại công việc này?
 
-\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_
-
-\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_
-
-\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_
-
-\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_
-
-\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_
-
-\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_
+AI hỗ trợ chuyển yêu cầu thành bảng truy vết, tạo runner và tổng hợp số liệu. Các lỗi thường gặp là gom nhiều tiêu chí vào một dòng, giả định cấu trúc DOM và kết luận từ ảnh chụp dữ liệu quá sớm. Các kết quả được dùng sau khi so expected với nguồn, chạy lại fixture lỗi và kiểm tra lại log cùng ảnh. Tôi dùng AI để mở rộng khả năng đối chiếu, còn phạm vi, dữ liệu phiên và kết luận dựa trên bằng chứng thực tế. Các phiên kỹ thuật và phiên có người tham gia được ghi riêng.
 
 ## 6. Mandatory Disclosure (dán nguyên văn)
 
 > *"\[Test case / script / dataset / báo cáo\] này được sinh phiên bản đầu bởi \[tên công cụ AI\]; tôi đã rà soát và chỉnh sửa \[phần X\], bổ sung \[edge case Y, Z\]; \[phần W\] do tôi tự viết. AI Audit Report chi tiết đính kèm ở Phụ lục A. Tôi cam đoan không dùng AI để sinh bất kỳ artifact nào thuộc danh mục bị cấm."*
 
+I use AI tools for the following tasks. OpenAI Codex hỗ trợ phân tích yêu cầu, biên tập các mục GUI do sinh viên viết, viết runner, đối chiếu kết quả, chấm SUS, biên soạn skill và trình bày báo cáo. Sinh viên viết checklist, tổ chức bảy phiên, cung cấp phản hồi và video, xác nhận phạm vi và kết quả đối chiếu. Ảnh thử nghiệm và bản ghi đơn đến từ thực thi thật. Hồ sơ AI-02 và nhật ký tương tác ghi rõ phần công cụ hỗ trợ.
+
 ## Chữ ký
 
-| Họ tên sinh viên (in hoa): |                                        |
+| Họ tên sinh viên (in hoa): | TỐNG DƯƠNG THÁI HÒA |
 |----------------------------|----------------------------------------|
-| MSSV:                      |                                        |
-| Lớp / Khoá:                |                                        |
+| MSSV:                      | 23120262 |
+| Lớp / Khoá:                | Software Testing - CQ2023/3 |
 | Môn học:                   | CS423 / CSC13003 – Kiểm chứng Phần mềm |
-| Giảng viên:                |                                        |
-| Ngày:                      |                                        |
+| Giảng viên:                | Lam Quang Vu, Tran Duy Hoang, Tran Thi Bich Hanh, Truong Phuoc Loc và Ho Tuan Thanh |
+| Ngày:                      | 10/11/2026 |
 | Chữ ký:                    |                                        |
+
+## AI Critique
+
+Trong HW03, gợi ý đầu của AI gom các tiêu chí giao diện theo nhóm lớn. Một dòng về điều hướng bao trùm nhiều màn hình, nên người chạy khó biết phải kiểm breadcrumb ở đâu và khi nào. Tôi tách tiêu chí theo màn hình, trạng thái và điều kiện quan sát, rồi ghi lý do cho 53 mục mở rộng. Một lỗi khác xuất hiện trong runner. Locator mặc định tìm ô mật khẩu theo kiểu password, trong khi fixture trên baseline dùng trường text. Timeout đầu tiên phản ánh cách thiết lập phép thử. Kết quả chỉ được chốt sau khi sửa locator và chạy lại cùng tiêu chí. Ở Task 2, lần đọc SQLite đầu tiên chưa thấy đơn P07. Sau khi tôi báo đã có đơn, AI đọc lại và tìm được bản ghi có VIP100. Thời điểm đọc ảnh hưởng đến kết luận về dữ liệu đang thay đổi. Tôi cũng đối chiếu xem một đơn được lưu có đủ để kết luận hoàn thành nhiệm vụ hay không. SQLite chỉ cho thấy tổng tiền và trạng thái, còn sản phẩm, số lượng và phản ứng của người dùng cần nguồn khác. Qua các ví dụ này, nguyên tắc tôi dùng là xác định oracle, nguồn và phạm vi trước khi giao việc cho AI. Khi hai nguồn khác nhau, tôi giữ cả điều kiện và thời điểm đối chiếu để giải thích kết quả.
 
 ## Tham khảo
 

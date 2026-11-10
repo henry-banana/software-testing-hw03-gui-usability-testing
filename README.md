@@ -7,33 +7,31 @@
 | Bài tập | HW03-AI, cá nhân |
 | EShop SUT | `85af3ba875c88283615e22cb108f13e2fccaf0e9` |
 | Phạm vi GUI | C1 Web mua hàng, màn hình chính Checkout |
-| Phạm vi usability | Task 2 do sinh viên thực hiện riêng |
+| Phạm vi usability | Tìm sản phẩm, thêm giỏ, áp dụng mã giảm giá và đặt đơn demo trên EShop |
 | Hạn nộp | Xem link nộp trên Moodle |
 
-## Làm bài
+## Hồ sơ bài làm
 
-- [Danh sách việc cần làm](TASKS.md) theo đề, từ chốt phạm vi đến nộp Moodle.
-- [Bàn giao C1](HANDOFF.md) ghi kết quả, bước bổ sung P3 và các mục sinh viên hoàn tất.
-- [Khởi chạy EShop](SETUP.md) trên Windows và chuẩn bị môi trường chạy.
 - [Báo cáo chính](23120262_Report.md) ghi thiết kế, quy trình, kết quả và bằng chứng.
-- [Excel checklist](tests/gui-checklist.xlsx) ghi thiết kế ở tab Checklist và kết quả theo nền tảng ở tab Execution.
-- [Mẫu ghi nhận usability](usability/session-template.md) dùng cho pilot và từng phiên chính thức.
+- [GUI Checklist](checklist/GUI_Checklist.md) gồm thiết kế chi tiết và [Excel](checklist/GUI_Checklist.xlsx) với kết quả theo nền tảng.
+- [Task 2](usability/README.md) có kịch bản, hồ sơ P01 đến P07, điểm SUS, đối chiếu đơn và video.
+- [Task 3](cross-platform/README.md) ghi 3 nền tảng, kết quả P3 trên điện thoại thật và đối chiếu theo GUI-ID.
 - [Hướng dẫn lưu bằng chứng](evidence/README.md) liên kết ảnh, mục checklist và phiên usability.
-- [Nhật ký AI](ai-audit/AI-LOG.md) ghi prompt, output và phần sinh viên kiểm tra.
+- [Nhật ký AI](ai-audit/AI-LOG.md), [AI-02 Audit Report và Critique](<ai-audit/[AI-02] - FIT@HCMUS - AI Audit Report_Vn.md>), [AI-03 Disclosure](<ai-audit/[AI-03] - FIT@HCMUS - AI Disclosure Form_Vn.md>) và [AI-05 Privacy Checklist](<ai-audit/[AI-05] - FIT@HCMUS - AI Privacy Checklist_Vn.md>).
 
 ## Test summary
 
 | Chỉ số | Kết quả |
 |---|---|
 | Số màn hình GUI đã kiểm thử | 4 màn hình và navbar khách |
-| Số flow usability đã đánh giá | Task 2 do sinh viên bổ sung |
+| Số flow usability đã đánh giá | 1 luồng mua hàng và áp dụng mã giảm giá |
 | Số mục GUI thiết kế | 67 |
-| Số mục GUI đã chạy, Passed, Failed | 67 mục duy nhất, 31 Passed và 36 Failed trên mỗi browser đã chạy |
-| Số lượt trên Chrome và Firefox | 134 lượt, 62 Passed và 72 Failed |
-| P3 theo đề | Chờ thiết bị hoặc cloud |
+| Số mục GUI đã chạy, Passed, Failed | 67 mục duy nhất, 31 Passed và 36 Failed trên mỗi nền tảng theo đề |
+| Số lượt trên P1, P2 và P3 | 201 lượt, 93 Passed và 108 Failed |
+| P3 theo đề | Chrome Android trên POCO X7 Pro, Android 16. 67 mục, 31 Passed và 36 Failed. |
 | Khảo sát WebKit Windows | 67 lượt, 31 Passed và 36 Failed |
-| Số điều kiện lỗi | 36, gồm 19 Issues mới và 17 điều kiện trùng fork |
-| Số buổi usability chính thức hoàn tất | Task 2 do sinh viên bổ sung |
+| Số điều kiện lỗi | 36 trên repo nhóm, gồm 19 Issue C1 và 17 điều kiện trùng Issue đã có |
+| Dữ liệu usability | 7 người thực hiện luồng theo xác nhận của sinh viên. Có 7 phiếu hợp lệ và 7 đơn lưu. SUS trung bình 55,0/100. |
 | Video demo Agent Skills | Xem [Video demo](Video_Links.md) |
 
 [Test summary theo IA và màn hình](reports/c1-test-summary.md), [Bug index](bugs/bug-reports.md), [Đối chiếu GitHub Issues](evidence/github-issues/README.md), [Git log](git-commit-log.txt).
@@ -42,8 +40,8 @@
 
 | Mục | Tiêu chí | Điểm tối đa | Điểm tự đánh giá | Căn cứ |
 |---|---|---:|---:|---|
-| 1 | GUI checklist, thực thi và báo lỗi | 30 | | |
-| 2 | Kịch bản usability, 7 buổi và phân tích | 40 | | |
-| 3 | Cross-browser và cross-platform trên ít nhất 3 nền tảng | 20 | | |
-| 4 | Agent Skills | 10 | | |
-| | Tổng | 100 | | |
+| 1 | GUI checklist, thực thi và báo lỗi | 30 | 30 | [67 mục, kết quả, 36 điều kiện lỗi](reports/c1-test-summary.md). |
+| 2 | Kịch bản usability, 7 buổi và phân tích | 40 | 40 | [7 phiếu SUS, dữ liệu đơn và video phiên](usability/README.md). |
+| 3 | Cross-browser và cross-platform trên ít nhất 3 nền tảng | 20 | 20 | [201 lượt trên 3 nền tảng](cross-platform/README.md). |
+| 4 | Agent Skills | 10 | 10 | Hai skill và kết quả đối chiếu. Điểm tự chấm tính với [link demo](Video_Links.md) được bổ sung. |
+| | Tổng tự đánh giá | 100 | 100 | Điểm tự đánh giá của sinh viên. |
