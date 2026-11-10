@@ -86,9 +86,9 @@ Tiêu chí bổ sung về tên truy cập được phân biệt với yêu cầu
 | GUI-066 | IA-04 | Checkout | FR-08 | checkout | Xác nhận đơn demo rồi mở Giỏ hàng bằng navbar. | Sau khi thanh toán thành công, Giỏ hàng trống. |
 | GUI-067 | IA-04 | Checkout | FR-08 | checkout | Sau thành công bấm Quay lại trang chủ. | Trở về Trang chủ và danh sách tải được. |
 
-## Rà soát bản nháp
+## Mục sinh viên bổ sung sau bản nháp AI
 
-Bản nháp gốc ở [C1 first draft](../ai-audit/c1-first-draft.md). Bảng dưới ghi phần mở rộng kỹ thuật của Codex.
+Theo xác nhận của sinh viên, sinh viên viết 67 mục trong checklist hiện tại và dùng AI hỗ trợ chỉnh câu chữ. Trong đó, 53 mục bổ sung độ phủ so với bản nháp AI và có lý do theo từng GUI-ID. 14 mục còn lại triển khai các gợi ý đã có trong bản nháp. Bảng dưới ghi lý do bổ sung hoặc tách mục. [Bản nháp AI C1](https://github.com/henry-banana/software-testing-hw03-gui-usability-testing/blob/7d7c453/ai-audit/c1-first-draft.md).
 
 | Mã | Lý do cần bổ sung hoặc tách |
 |---|---|
@@ -120,7 +120,7 @@ Bản nháp gốc ở [C1 first draft](../ai-audit/c1-first-draft.md). Bảng d�
 | GUI-036 | Bản nháp chỉ nêu quy tắc giao diện tổng quát, chưa đọc FR nghiệp vụ tương ứng. |
 | GUI-037 | Bản nháp chỉ nêu quy tắc giao diện tổng quát, chưa đọc FR nghiệp vụ tương ứng. |
 | GUI-038 | Bản nháp chỉ nêu quy tắc giao diện tổng quát, chưa đọc FR nghiệp vụ tương ứng. |
-| GUI-039 | Bản nháp chỉ xét đường đi qua nút giỏ, thiếu truy cập URL trực tiếp. |
+| GUI-039 | Bản nháp chưa xét trường hợp khách mở trực tiếp URL Checkout. |
 | GUI-041 | Bản nháp gộp nhiều trạng thái và màn hình vào một dòng. |
 | GUI-042 | Bản nháp thiếu điều kiện kích hoạt và phản hồi đo được. |
 | GUI-043 | Bản nháp thiếu điều kiện kích hoạt và phản hồi đo được. |
