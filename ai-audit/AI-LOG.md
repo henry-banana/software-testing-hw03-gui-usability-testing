@@ -214,3 +214,4 @@ Công cụ OpenAI Codex, Git và Python. Ghi nhận khoảng 23:38, UTC+07:00.
 
 - Gắn [video demo Agent Skills](https://youtu.be/_hZwG7ia6PY) trong README và [Video Links](../Video_Links.md).
 - Cập nhật Git log, kiểm danh mục file và đóng gói hồ sơ Moodle theo điểm tự chấm đã ghi.
+- Giảm dung lượng bốn PDF bằng cách chỉ nhúng ký tự được dùng. Đối chiếu lại nội dung, liên kết và ảnh render của đủ 15 trang.
