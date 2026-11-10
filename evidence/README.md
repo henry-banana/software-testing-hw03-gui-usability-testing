@@ -1,19 +1,19 @@
-# Bằng chứng kiểm thử
+# Bằng chứng HW03
 
-## Kết quả C1
-
-| Mã | Browser | Báo cáo từng mục | Dữ liệu thô | Ảnh lỗi |
+| Mã | Môi trường | Kết quả từng mục | Dữ liệu thô | Ảnh Failed |
 |---|---|---|---|---|
-| P1 | Google Chrome | [Markdown](execution/chrome.md) | [JSON](execution/chrome.json) | [Ảnh](screenshots/chrome/) |
-| P2 | Firefox của Playwright | [Markdown](execution/firefox.md) | [JSON](execution/firefox.json) | [Ảnh](screenshots/firefox/) |
-| P3 | Chờ Safari thật, Android Chrome thật hoặc Expo Go | | | |
-| X1 | WebKit Windows, khảo sát thêm | [Markdown](execution/webkit.md) | [JSON](execution/webkit.json) | [Ảnh](screenshots/webkit/) |
+| P1 | Google Chrome | [Markdown](execution/chrome.md) | [JSON](execution/chrome.json) | [Thư mục ảnh](screenshots/chrome/) |
+| P2 | Firefox của Playwright | [Markdown](execution/firefox.md) | [JSON](execution/firefox.json) | [Thư mục ảnh](screenshots/firefox/) |
+| P3 | Google Chrome Android trên POCO X7 Pro | [Markdown](execution/android-chrome.md) | [JSON](execution/android-chrome.json) | [Thư mục ảnh](screenshots/android-chrome/) |
+| X1 | WebKit Windows, khảo sát thêm | [Markdown](execution/webkit.md) | [JSON](execution/webkit.json) | [Thư mục ảnh](screenshots/webkit/) |
 
-Ảnh gốc được đặt theo GUI-ID và browser. Ảnh có email và form nhận diện được tách vào bộ bàn giao riêng. Xem [đối chiếu Issues](github-issues/README.md) để phân biệt ảnh lỗi SUT và ảnh hiển thị trên GitHub.
+- Đặt tên ảnh Failed theo GUI-ID trong thư mục của từng browser. Ghi lý do trong Notes, ảnh và Issue trong chỉ mục tương ứng.
+- Dùng [bằng chứng GitHub Issues](github-issues/README.md) để tìm ảnh lỗi, ảnh trang Issue và trạng thái kiểm tra.
+- Lưu ảnh nộp có email, họ tên và MSSV riêng trong `hw03/.local/submission-evidence/`. Dùng tên nền tảng, thiết bị hoặc OS và URL SUT trong ảnh.
+- Lưu ghi chú Task 2 bằng mã phiên tại [usability](../usability/README.md). Lưu recording và liên hệ trong `hw03/.local/usability/`.
 
-## Quy ước lưu bằng chứng
+## Bằng chứng Task 2
 
-- Lưu ảnh mục Failed theo mã mục và nền tảng, ví dụ `GUI-001-P1.png`. Ghi mã tương ứng trong Excel và báo cáo.
-- Ghi trình duyệt, OS, thiết bị, URL và ngày chạy cho từng nền tảng. Gắn ảnh của từng lỗi vào GitHub Issue và lưu link trong báo cáo.
-- Lưu ghi chú usability theo mã P01 đến P07. Đặt recording và danh sách liên hệ xác minh trong `.local/` để tách khỏi Git.
-- Chỉ ghi ảnh và kết quả đã thu được trong buổi chạy thật. Đối chiếu email sinh viên trên ảnh và điều kiện nhận diện của đề trước khi đóng gói.
+- Hai workbook gốc của Form 1 và Form 2 được lưu cùng nhau tại `hw03/.local/usability/evidence/`. [Phản hồi SUS theo mã](../usability/responses.csv) có 7 phiếu và 70 câu trả lời.
+- [Dữ liệu đơn và lượt dùng coupon](usability/study-orders.json) lấy từ SQLite của môi trường study và chỉ giữ dữ liệu theo mã demo.
+- Bảng liên hệ đã che số nằm tại `hw03/.local/usability/participants-moodle.md`. [Hồ sơ Task 2](../usability/README.md), [video Task 2](https://youtu.be/FxEnlF9xup0).

@@ -1,0 +1,856 @@
+{
+  "platform": "android-chrome",
+  "browser": "Google Chrome Android",
+  "version": "156.0.8078.80",
+  "os": "Android 16",
+  "device": "POCO X7 Pro (2412DPC0AG)",
+  "viewport": {
+    "width": 375,
+    "height": 738,
+    "devicePixelRatio": 3.25,
+    "screenWidth": 376,
+    "screenHeight": 835,
+    "userAgent": "Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Mobile Safari/537.36",
+    "locale": "en-US"
+  },
+  "webUrl": "http://localhost:5173",
+  "node": "v24.16.0",
+  "playwright": "1.65.0",
+  "locale": "en-US",
+  "baseline": "85af3ba875c88283615e22cb108f13e2fccaf0e9",
+  "originalSqliteSha256": "c63f00544180ba1fbb1427a9b9dd3f1784842698809972f33ce90482e7420ba6",
+  "startedAt": "2026-11-10T10:11:41.036Z",
+  "finishedAt": "2026-11-10T10:13:34.531Z",
+  "results": [
+    {
+      "id": "GUI-001",
+      "startedAt": "2026-11-10T10:11:41.036Z",
+      "platform": "android-chrome",
+      "status": "Failed",
+      "actual": [
+        "Danh sách sản phẩm",
+        "Hiển thị 5 sản phẩm"
+      ],
+      "screenshot": "evidence/screenshots/android-chrome/GUI-001.png",
+      "url": "http://localhost:5173/",
+      "finishedAt": "2026-11-10T10:11:42.280Z"
+    },
+    {
+      "id": "GUI-002",
+      "startedAt": "2026-11-10T10:11:42.336Z",
+      "platform": "android-chrome",
+      "status": "Passed",
+      "actual": [
+        "iPhone 15 Pro Max"
+      ],
+      "url": "http://localhost:5173/product/1",
+      "finishedAt": "2026-11-10T10:11:42.978Z"
+    },
+    {
+      "id": "GUI-003",
+      "startedAt": "2026-11-10T10:11:43.048Z",
+      "platform": "android-chrome",
+      "status": "Failed",
+      "actual": [],
+      "screenshot": "evidence/screenshots/android-chrome/GUI-003.png",
+      "url": "http://localhost:5173/cart",
+      "finishedAt": "2026-11-10T10:11:44.313Z"
+    },
+    {
+      "id": "GUI-004",
+      "startedAt": "2026-11-10T10:11:44.399Z",
+      "platform": "android-chrome",
+      "status": "Failed",
+      "actual": [],
+      "screenshot": "evidence/screenshots/android-chrome/GUI-004.png",
+      "url": "http://localhost:5173/checkout",
+      "finishedAt": "2026-11-10T10:11:46.098Z"
+    },
+    {
+      "id": "GUI-005",
+      "startedAt": "2026-11-10T10:11:46.182Z",
+      "platform": "android-chrome",
+      "status": "Failed",
+      "actual": [
+        "30,000,000 VND",
+        "28,000,000 VND",
+        "45,000,000 VND",
+        "6,000,000 VND",
+        "4,000,000 VND"
+      ],
+      "screenshot": "evidence/screenshots/android-chrome/GUI-005.png",
+      "url": "http://localhost:5173/",
+      "finishedAt": "2026-11-10T10:11:47.224Z"
+    },
+    {
+      "id": "GUI-006",
+      "startedAt": "2026-11-10T10:11:47.289Z",
+      "platform": "android-chrome",
+      "status": "Passed",
+      "actual": "30,000,000 ₫",
+      "url": "http://localhost:5173/product/1",
+      "finishedAt": "2026-11-10T10:11:48.000Z"
+    },
+    {
+      "id": "GUI-007",
+      "startedAt": "2026-11-10T10:11:48.063Z",
+      "platform": "android-chrome",
+      "status": "Passed",
+      "actual": [
+        "30,000,000 ₫",
+        "30,000,000 ₫"
+      ],
+      "url": "http://localhost:5173/cart",
+      "finishedAt": "2026-11-10T10:11:48.853Z"
+    },
+    {
+      "id": "GUI-008",
+      "startedAt": "2026-11-10T10:11:48.925Z",
+      "platform": "android-chrome",
+      "status": "Passed",
+      "actual": "Tổng thanh toán: 30,000,000 ₫",
+      "url": "http://localhost:5173/checkout",
+      "finishedAt": "2026-11-10T10:11:50.127Z"
+    },
+    {
+      "id": "GUI-009",
+      "startedAt": "2026-11-10T10:11:50.210Z",
+      "platform": "android-chrome",
+      "status": "Passed",
+      "actual": "rgb(37, 99, 235)",
+      "url": "http://localhost:5173/",
+      "finishedAt": "2026-11-10T10:11:50.841Z"
+    },
+    {
+      "id": "GUI-010",
+      "startedAt": "2026-11-10T10:11:50.907Z",
+      "platform": "android-chrome",
+      "status": "Failed",
+      "actual": "rgb(22, 163, 74)",
+      "screenshot": "evidence/screenshots/android-chrome/GUI-010.png",
+      "url": "http://localhost:5173/product/1",
+      "finishedAt": "2026-11-10T10:11:52.185Z"
+    },
+    {
+      "id": "GUI-011",
+      "startedAt": "2026-11-10T10:11:52.256Z",
+      "platform": "android-chrome",
+      "status": "Passed",
+      "actual": [
+        "rgba(0, 0, 0, 0)",
+        "rgb(239, 68, 68)"
+      ],
+      "url": "http://localhost:5173/cart",
+      "finishedAt": "2026-11-10T10:11:53.186Z"
+    },
+    {
+      "id": "GUI-012",
+      "startedAt": "2026-11-10T10:11:53.261Z",
+      "platform": "android-chrome",
+      "status": "Failed",
+      "actual": "rgb(22, 163, 74)",
+      "screenshot": "evidence/screenshots/android-chrome/GUI-012.png",
+      "url": "http://localhost:5173/checkout",
+      "finishedAt": "2026-11-10T10:11:55.040Z"
+    },
+    {
+      "id": "GUI-013",
+      "startedAt": "2026-11-10T10:11:55.122Z",
+      "platform": "android-chrome",
+      "status": "Failed",
+      "actual": "rgb(249, 115, 22)",
+      "screenshot": "evidence/screenshots/android-chrome/GUI-013.png",
+      "url": "http://localhost:5173/checkout",
+      "finishedAt": "2026-11-10T10:11:56.950Z"
+    },
+    {
+      "id": "GUI-014",
+      "startedAt": "2026-11-10T10:11:57.034Z",
+      "platform": "android-chrome",
+      "status": "Passed",
+      "actual": "Tìm",
+      "url": "http://localhost:5173/",
+      "finishedAt": "2026-11-10T10:11:57.683Z"
+    },
+    {
+      "id": "GUI-015",
+      "startedAt": "2026-11-10T10:13:33.199Z",
+      "platform": "android-chrome",
+      "status": "Passed",
+      "actual": [
+        "Áp dụng",
+        "Xác Nhận Thanh Toán"
+      ],
+      "url": "http://localhost:5173/checkout",
+      "finishedAt": "2026-11-10T10:13:34.473Z"
+    },
+    {
+      "id": "GUI-016",
+      "startedAt": "2026-11-10T10:12:02.908Z",
+      "platform": "android-chrome",
+      "status": "Passed",
+      "actual": {
+        "type": "number",
+        "value": "1"
+      },
+      "url": "http://localhost:5173/product/1",
+      "finishedAt": "2026-11-10T10:12:03.634Z"
+    },
+    {
+      "id": "GUI-017",
+      "startedAt": "2026-11-10T10:12:03.699Z",
+      "platform": "android-chrome",
+      "status": "Failed",
+      "actual": {
+        "value": "0",
+        "feedback": "Đã thêm",
+        "rows": [
+          "iPhone 15 Pro Max30,000,000 ₫00 ₫Xóa"
+        ]
+      },
+      "screenshot": "evidence/screenshots/android-chrome/GUI-017.png",
+      "url": "http://localhost:5173/cart",
+      "finishedAt": "2026-11-10T10:12:05.441Z"
+    },
+    {
+      "id": "GUI-018",
+      "startedAt": "2026-11-10T10:12:05.520Z",
+      "platform": "android-chrome",
+      "status": "Failed",
+      "actual": {
+        "value": "-1",
+        "feedback": "Đã thêm",
+        "rows": [
+          "iPhone 15 Pro Max30,000,000 ₫-1-30,000,000 ₫Xóa"
+        ]
+      },
+      "screenshot": "evidence/screenshots/android-chrome/GUI-018.png",
+      "url": "http://localhost:5173/cart",
+      "finishedAt": "2026-11-10T10:12:07.223Z"
+    },
+    {
+      "id": "GUI-019",
+      "startedAt": "2026-11-10T10:12:07.315Z",
+      "platform": "android-chrome",
+      "status": "Failed",
+      "actual": {
+        "value": "1.5",
+        "feedback": "Đã thêm",
+        "rows": [
+          "iPhone 15 Pro Max30,000,000 ₫130,000,000 ₫Xóa"
+        ]
+      },
+      "screenshot": "evidence/screenshots/android-chrome/GUI-019.png",
+      "url": "http://localhost:5173/cart",
+      "finishedAt": "2026-11-10T10:12:09.109Z"
+    },
+    {
+      "id": "GUI-020",
+      "startedAt": "2026-11-10T10:12:09.182Z",
+      "platform": "android-chrome",
+      "status": "Failed",
+      "actual": {
+        "value": "",
+        "feedback": "Đã thêm",
+        "rows": [
+          "iPhone 15 Pro Max30,000,000 ₫NaNNaN ₫Xóa"
+        ]
+      },
+      "screenshot": "evidence/screenshots/android-chrome/GUI-020.png",
+      "url": "http://localhost:5173/cart",
+      "finishedAt": "2026-11-10T10:12:10.925Z"
+    },
+    {
+      "id": "GUI-021",
+      "startedAt": "2026-11-10T10:12:10.994Z",
+      "platform": "android-chrome",
+      "status": "Failed",
+      "actual": {
+        "editable": true,
+        "before": "30000000",
+        "after": "1"
+      },
+      "screenshot": "evidence/screenshots/android-chrome/GUI-021.png",
+      "url": "http://localhost:5173/checkout",
+      "finishedAt": "2026-11-10T10:12:12.838Z"
+    },
+    {
+      "id": "GUI-022",
+      "startedAt": "2026-11-10T10:12:12.911Z",
+      "platform": "android-chrome",
+      "status": "Failed",
+      "actual": {
+        "text": [
+          "Mã giảm giá không tồn tại hoặc đã bị vô hiệu hóa"
+        ],
+        "errorY": 499.69232177734375,
+        "buttonY": 427.69232177734375
+      },
+      "screenshot": "evidence/screenshots/android-chrome/GUI-022.png",
+      "url": "http://localhost:5173/checkout",
+      "finishedAt": "2026-11-10T10:12:15.016Z"
+    },
+    {
+      "id": "GUI-023",
+      "startedAt": "2026-11-10T10:12:15.100Z",
+      "platform": "android-chrome",
+      "status": "Passed",
+      "actual": {
+        "disabled": true
+      },
+      "url": "http://localhost:5173/checkout",
+      "finishedAt": "2026-11-10T10:12:16.230Z"
+    },
+    {
+      "id": "GUI-024",
+      "startedAt": "2026-11-10T10:12:16.295Z",
+      "platform": "android-chrome",
+      "status": "Passed",
+      "actual": {
+        "disabled": true
+      },
+      "url": "http://localhost:5173/checkout",
+      "finishedAt": "2026-11-10T10:12:17.462Z"
+    },
+    {
+      "id": "GUI-025",
+      "startedAt": "2026-11-10T10:12:17.525Z",
+      "platform": "android-chrome",
+      "status": "Passed",
+      "actual": {
+        "enabled": true
+      },
+      "url": "http://localhost:5173/checkout",
+      "finishedAt": "2026-11-10T10:12:18.665Z"
+    },
+    {
+      "id": "GUI-026",
+      "startedAt": "2026-11-10T10:12:18.729Z",
+      "platform": "android-chrome",
+      "status": "Failed",
+      "actual": "- spinbutton: \"1\"",
+      "screenshot": "evidence/screenshots/android-chrome/GUI-026.png",
+      "url": "http://localhost:5173/product/1",
+      "finishedAt": "2026-11-10T10:12:20.015Z"
+    },
+    {
+      "id": "GUI-027",
+      "startedAt": "2026-11-10T10:12:20.074Z",
+      "platform": "android-chrome",
+      "status": "Passed",
+      "actual": "- textbox \"Nhập mã giảm giá...\"",
+      "url": "http://localhost:5173/checkout",
+      "finishedAt": "2026-11-10T10:12:21.179Z"
+    },
+    {
+      "id": "GUI-028",
+      "startedAt": "2026-11-10T10:12:21.250Z",
+      "platform": "android-chrome",
+      "status": "Passed",
+      "actual": "http://localhost:5173/cart",
+      "url": "http://localhost:5173/cart",
+      "finishedAt": "2026-11-10T10:12:21.969Z"
+    },
+    {
+      "id": "GUI-029",
+      "startedAt": "2026-11-10T10:12:22.041Z",
+      "platform": "android-chrome",
+      "status": "Passed",
+      "actual": "/login",
+      "url": "http://localhost:5173/",
+      "finishedAt": "2026-11-10T10:12:22.561Z"
+    },
+    {
+      "id": "GUI-030",
+      "startedAt": "2026-11-10T10:12:22.618Z",
+      "platform": "android-chrome",
+      "status": "Passed",
+      "actual": "/register",
+      "url": "http://localhost:5173/",
+      "finishedAt": "2026-11-10T10:12:23.180Z"
+    },
+    {
+      "id": "GUI-031",
+      "startedAt": "2026-11-10T10:12:23.247Z",
+      "platform": "android-chrome",
+      "status": "Failed",
+      "actual": {
+        "current": null,
+        "classes": "hover:underline"
+      },
+      "screenshot": "evidence/screenshots/android-chrome/GUI-031.png",
+      "url": "http://localhost:5173/cart",
+      "finishedAt": "2026-11-10T10:12:24.664Z"
+    },
+    {
+      "id": "GUI-032",
+      "startedAt": "2026-11-10T10:12:24.753Z",
+      "platform": "android-chrome",
+      "status": "Failed",
+      "actual": "Giỏ hàng",
+      "screenshot": "evidence/screenshots/android-chrome/GUI-032.png",
+      "url": "http://localhost:5173/cart",
+      "finishedAt": "2026-11-10T10:12:26.159Z"
+    },
+    {
+      "id": "GUI-033",
+      "startedAt": "2026-11-10T10:12:26.228Z",
+      "platform": "android-chrome",
+      "status": "Failed",
+      "actual": {
+        "navigation": []
+      },
+      "screenshot": "evidence/screenshots/android-chrome/GUI-033.png",
+      "url": "http://localhost:5173/product/1",
+      "finishedAt": "2026-11-10T10:12:27.510Z"
+    },
+    {
+      "id": "GUI-034",
+      "startedAt": "2026-11-10T10:12:27.572Z",
+      "platform": "android-chrome",
+      "status": "Failed",
+      "actual": {
+        "navigation": []
+      },
+      "screenshot": "evidence/screenshots/android-chrome/GUI-034.png",
+      "url": "http://localhost:5173/cart",
+      "finishedAt": "2026-11-10T10:12:28.992Z"
+    },
+    {
+      "id": "GUI-035",
+      "startedAt": "2026-11-10T10:12:29.083Z",
+      "platform": "android-chrome",
+      "status": "Failed",
+      "actual": {
+        "navigation": []
+      },
+      "screenshot": "evidence/screenshots/android-chrome/GUI-035.png",
+      "url": "http://localhost:5173/checkout",
+      "finishedAt": "2026-11-10T10:12:30.989Z"
+    },
+    {
+      "id": "GUI-036",
+      "startedAt": "2026-11-10T10:12:31.060Z",
+      "platform": "android-chrome",
+      "status": "Passed",
+      "actual": "http://localhost:5173/",
+      "url": "http://localhost:5173/",
+      "finishedAt": "2026-11-10T10:12:31.715Z"
+    },
+    {
+      "id": "GUI-037",
+      "startedAt": "2026-11-10T10:12:31.803Z",
+      "platform": "android-chrome",
+      "status": "Failed",
+      "actual": {
+        "label": "← Mua tiếp",
+        "href": "/"
+      },
+      "screenshot": "evidence/screenshots/android-chrome/GUI-037.png",
+      "url": "http://localhost:5173/cart",
+      "finishedAt": "2026-11-10T10:12:33.193Z"
+    },
+    {
+      "id": "GUI-038",
+      "startedAt": "2026-11-10T10:12:33.281Z",
+      "platform": "android-chrome",
+      "status": "Passed",
+      "actual": {
+        "url": "http://localhost:5173/login",
+        "message": "Bạn cần đăng nhập để thanh toán!"
+      },
+      "url": "http://localhost:5173/login",
+      "finishedAt": "2026-11-10T10:12:34.270Z"
+    },
+    {
+      "id": "GUI-039",
+      "startedAt": "2026-11-10T10:12:34.334Z",
+      "platform": "android-chrome",
+      "status": "Failed",
+      "actual": {
+        "url": "http://localhost:5173/checkout",
+        "payVisible": true
+      },
+      "screenshot": "evidence/screenshots/android-chrome/GUI-039.png",
+      "url": "http://localhost:5173/checkout",
+      "finishedAt": "2026-11-10T10:12:35.409Z"
+    },
+    {
+      "id": "GUI-040",
+      "startedAt": "2026-11-10T10:12:35.471Z",
+      "platform": "android-chrome",
+      "status": "Failed",
+      "actual": [
+        {
+          "product": "iPhone 15 Pro Max",
+          "alt": ""
+        },
+        {
+          "product": "Samsung Galaxy S24 Ultra",
+          "alt": ""
+        },
+        {
+          "product": "MacBook Pro M3",
+          "alt": ""
+        },
+        {
+          "product": "Tai nghe AirPods Pro 2",
+          "alt": ""
+        },
+        {
+          "product": "Bàn phím cơ Keychron Q1",
+          "alt": ""
+        }
+      ],
+      "screenshot": "evidence/screenshots/android-chrome/GUI-040.png",
+      "url": "http://localhost:5173/",
+      "finishedAt": "2026-11-10T10:12:36.595Z"
+    },
+    {
+      "id": "GUI-041",
+      "startedAt": "2026-11-10T10:12:36.671Z",
+      "platform": "android-chrome",
+      "status": "Passed",
+      "actual": "iPhone 15 Pro Max",
+      "url": "http://localhost:5173/product/1",
+      "finishedAt": "2026-11-10T10:12:37.362Z"
+    },
+    {
+      "id": "GUI-042",
+      "startedAt": "2026-11-10T10:12:37.427Z",
+      "platform": "android-chrome",
+      "status": "Failed",
+      "actual": "Danh sách sản phẩm\nTìm\nKết quả tìm kiếm cho: HW03NOITEM2026",
+      "screenshot": "evidence/screenshots/android-chrome/GUI-042.png",
+      "url": "http://localhost:5173/",
+      "finishedAt": "2026-11-10T10:12:38.587Z"
+    },
+    {
+      "id": "GUI-043",
+      "startedAt": "2026-11-10T10:12:38.676Z",
+      "platform": "android-chrome",
+      "screenshot": "evidence/screenshots/android-chrome/GUI-043.png",
+      "status": "Failed",
+      "actual": "Danh sách sản phẩm\nTìm",
+      "url": "http://localhost:5173/",
+      "finishedAt": "2026-11-10T10:12:39.815Z"
+    },
+    {
+      "id": "GUI-044",
+      "startedAt": "2026-11-10T10:12:39.885Z",
+      "platform": "android-chrome",
+      "status": "Passed",
+      "actual": [
+        "iPhone 15 Pro Max"
+      ],
+      "url": "http://localhost:5173/",
+      "finishedAt": "2026-11-10T10:12:40.637Z"
+    },
+    {
+      "id": "GUI-045",
+      "startedAt": "2026-11-10T10:12:40.706Z",
+      "platform": "android-chrome",
+      "status": "Failed",
+      "actual": {
+        "rendered": [
+          "HW03"
+        ],
+        "body": "Danh sách sản phẩm\nTìm\nKết quả tìm kiếm cho: HW03"
+      },
+      "screenshot": "evidence/screenshots/android-chrome/GUI-045.png",
+      "url": "http://localhost:5173/",
+      "finishedAt": "2026-11-10T10:12:41.931Z"
+    },
+    {
+      "id": "GUI-046",
+      "startedAt": "2026-11-10T10:12:42.000Z",
+      "platform": "android-chrome",
+      "status": "Passed",
+      "actual": {
+        "title": "iPhone 15 Pro Max",
+        "img": "https://placehold.co/300x300/png?text=iPhone+15",
+        "body": "iPhone 15 Pro Max\n\n30,000,000 ₫\n\nĐiện thoại cao cấp của Apple\n\nSố lượng:\nThêm vào giỏ hàng"
+      },
+      "url": "http://localhost:5173/product/1",
+      "finishedAt": "2026-11-10T10:12:42.743Z"
+    },
+    {
+      "id": "GUI-047",
+      "startedAt": "2026-11-10T10:12:42.815Z",
+      "platform": "android-chrome",
+      "status": "Failed",
+      "actual": [],
+      "screenshot": "evidence/screenshots/android-chrome/GUI-047.png",
+      "url": "http://localhost:5173/product/1",
+      "finishedAt": "2026-11-10T10:12:44.074Z"
+    },
+    {
+      "id": "GUI-048",
+      "startedAt": "2026-11-10T10:12:44.149Z",
+      "platform": "android-chrome",
+      "status": "Failed",
+      "actual": {
+        "feedback": "Thêm vào giỏ hàng",
+        "rows": []
+      },
+      "screenshot": "evidence/screenshots/android-chrome/GUI-048.png",
+      "url": "http://localhost:5173/cart",
+      "finishedAt": "2026-11-10T10:12:45.717Z"
+    },
+    {
+      "id": "GUI-049",
+      "startedAt": "2026-11-10T10:12:45.803Z",
+      "platform": "android-chrome",
+      "status": "Failed",
+      "actual": {
+        "before": "Giỏ hàng\nĐăng nhập\nĐăng ký",
+        "after": "Giỏ hàng\nĐăng nhập\nĐăng ký",
+        "notices": []
+      },
+      "screenshot": "evidence/screenshots/android-chrome/GUI-049.png",
+      "url": "http://localhost:5173/",
+      "finishedAt": "2026-11-10T10:12:47.116Z"
+    },
+    {
+      "id": "GUI-050",
+      "startedAt": "2026-11-10T10:12:47.186Z",
+      "platform": "android-chrome",
+      "status": "Failed",
+      "actual": [
+        "Sản phẩm",
+        "Giá",
+        "Số lượng",
+        "Thành tiền",
+        "Thao tác"
+      ],
+      "screenshot": "evidence/screenshots/android-chrome/GUI-050.png",
+      "url": "http://localhost:5173/cart",
+      "finishedAt": "2026-11-10T10:12:48.556Z"
+    },
+    {
+      "id": "GUI-051",
+      "startedAt": "2026-11-10T10:12:48.631Z",
+      "platform": "android-chrome",
+      "status": "Failed",
+      "actual": [
+        "Xóa"
+      ],
+      "screenshot": "evidence/screenshots/android-chrome/GUI-051.png",
+      "url": "http://localhost:5173/cart",
+      "finishedAt": "2026-11-10T10:12:49.976Z"
+    },
+    {
+      "id": "GUI-052",
+      "startedAt": "2026-11-10T10:12:50.056Z",
+      "platform": "android-chrome",
+      "status": "Failed",
+      "actual": {
+        "rows": [
+          "iPhone 15 Pro Max30,000,000 ₫130,000,000 ₫Xóa",
+          "iPhone 15 Pro Max30,000,000 ₫130,000,000 ₫Xóa"
+        ],
+        "quantities": [
+          "1",
+          "1"
+        ]
+      },
+      "screenshot": "evidence/screenshots/android-chrome/GUI-052.png",
+      "url": "http://localhost:5173/cart",
+      "finishedAt": "2026-11-10T10:12:51.964Z"
+    },
+    {
+      "id": "GUI-053",
+      "startedAt": "2026-11-10T10:12:52.048Z",
+      "platform": "android-chrome",
+      "status": "Failed",
+      "actual": "Giỏ Hàng\nSản phẩm\tGiá\tSố lượng\tThành tiền\tThao tác\niPhone 15 Pro Max\t30,000,000 ₫\t1\t30,000,000 ₫\tXóa\nTổng tạm tính: 30,000,000 ₫\n← Mua tiếp\nTiến hành thanh toán",
+      "screenshot": "evidence/screenshots/android-chrome/GUI-053.png",
+      "url": "http://localhost:5173/cart",
+      "finishedAt": "2026-11-10T10:12:53.444Z"
+    },
+    {
+      "id": "GUI-054",
+      "startedAt": "2026-11-10T10:12:53.514Z",
+      "platform": "android-chrome",
+      "status": "Failed",
+      "actual": {
+        "custom": 0,
+        "rows": 0
+      },
+      "screenshot": "evidence/screenshots/android-chrome/GUI-054.png",
+      "url": "http://localhost:5173/cart",
+      "finishedAt": "2026-11-10T10:12:55.025Z"
+    },
+    {
+      "id": "GUI-055",
+      "startedAt": "2026-11-10T10:12:55.113Z",
+      "platform": "android-chrome",
+      "status": "Passed",
+      "actual": [
+        "Giỏ hàng của bạn đang trống"
+      ],
+      "url": "http://localhost:5173/cart",
+      "finishedAt": "2026-11-10T10:12:55.737Z"
+    },
+    {
+      "id": "GUI-056",
+      "startedAt": "2026-11-10T10:12:55.815Z",
+      "platform": "android-chrome",
+      "status": "Failed",
+      "actual": {
+        "matches": 0
+      },
+      "screenshot": "evidence/screenshots/android-chrome/GUI-056.png",
+      "url": "http://localhost:5173/cart",
+      "finishedAt": "2026-11-10T10:12:56.841Z"
+    },
+    {
+      "id": "GUI-057",
+      "startedAt": "2026-11-10T10:12:56.917Z",
+      "platform": "android-chrome",
+      "status": "Passed",
+      "actual": [
+        "iPhone 15 Pro Max x 1 — 30,000,000 ₫"
+      ],
+      "url": "http://localhost:5173/checkout",
+      "finishedAt": "2026-11-10T10:12:58.108Z"
+    },
+    {
+      "id": "GUI-058",
+      "startedAt": "2026-11-10T10:12:58.195Z",
+      "platform": "android-chrome",
+      "status": "Passed",
+      "actual": "Tổng thanh toán: 30,000,000 ₫",
+      "url": "http://localhost:5173/checkout",
+      "finishedAt": "2026-11-10T10:12:59.318Z"
+    },
+    {
+      "id": "GUI-059",
+      "startedAt": "2026-11-10T10:12:59.383Z",
+      "platform": "android-chrome",
+      "status": "Passed",
+      "actual": "Xác Nhận Đơn Hàng\nSản phẩm:\niPhone 15 Pro Max x 1 — 30,000,000 ₫\nTổng tiền thanh toán (VND):\nMã Giảm Giá\nÁp dụng\n\nMã giảm giá không tồn tại hoặc đã bị vô hiệu hóa\n\nTổng thanh toán: 30,000,000 ₫\nXác Nhận Thanh Toán",
+      "url": "http://localhost:5173/checkout",
+      "finishedAt": "2026-11-10T10:13:01.735Z"
+    },
+    {
+      "id": "GUI-060",
+      "startedAt": "2026-11-10T10:13:01.812Z",
+      "platform": "android-chrome",
+      "status": "Passed",
+      "actual": "Xác Nhận Đơn Hàng\nSản phẩm:\niPhone 15 Pro Max x 1 — 30,000,000 ₫\nTổng tiền thanh toán (VND):\nMã Giảm Giá\nÁp dụng\n\nMã giảm giá đã hết hạn\n\nTổng thanh toán: 30,000,000 ₫\nXác Nhận Thanh Toán",
+      "url": "http://localhost:5173/checkout",
+      "finishedAt": "2026-11-10T10:13:03.157Z"
+    },
+    {
+      "id": "GUI-061",
+      "startedAt": "2026-11-10T10:13:03.226Z",
+      "platform": "android-chrome",
+      "status": "Passed",
+      "actual": "Xác Nhận Đơn Hàng\nSản phẩm:\niPhone 15 Pro Max x 1 — 30,000,000 ₫\nTổng tiền thanh toán (VND):\nMã Giảm Giá\nÁp dụng\n\n✅ Áp dụng thành công! Giảm 50,000 ₫\n\nTiết kiệm: 50,000 ₫\n\nThành tiền: 29,950,000 ₫\n\nTổng thanh toán: 29,950,000 ₫\nXác Nhận Thanh Toán",
+      "url": "http://localhost:5173/checkout",
+      "finishedAt": "2026-11-10T10:13:04.599Z"
+    },
+    {
+      "id": "GUI-062",
+      "startedAt": "2026-11-10T10:13:04.674Z",
+      "platform": "android-chrome",
+      "status": "Failed",
+      "actual": "Xác Nhận Đơn Hàng\nSản phẩm:\niPhone 15 Pro Max x 1 — 30,000,000 ₫\nTổng tiền thanh toán (VND):\nMã Giảm Giá\nÁp dụng\n\n✅ Áp dụng thành công! Giảm 10%\n\nTiết kiệm: -270,000,000 ₫\n\nThành tiền: 300,000,000 ₫\n\nTổng thanh toán: 300,000,000 ₫\nXác Nhận Thanh Toán",
+      "screenshot": "evidence/screenshots/android-chrome/GUI-062.png",
+      "url": "http://localhost:5173/checkout",
+      "finishedAt": "2026-11-10T10:13:06.719Z"
+    },
+    {
+      "id": "GUI-063",
+      "startedAt": "2026-11-10T10:13:06.791Z",
+      "platform": "android-chrome",
+      "status": "Passed",
+      "actual": "Xác Nhận Đơn Hàng\nSản phẩm:\niPhone 15 Pro Max x 1 — 30,000,000 ₫\nTổng tiền thanh toán (VND):\nMã Giảm Giá\nÁp dụng\nTổng thanh toán: 30,000,000 ₫\nXác Nhận Thanh Toán",
+      "url": "http://localhost:5173/checkout",
+      "finishedAt": "2026-11-10T10:13:08.159Z"
+    },
+    {
+      "id": "GUI-064",
+      "startedAt": "2026-11-10T10:13:08.226Z",
+      "platform": "android-chrome",
+      "status": "Passed",
+      "actual": {
+        "visible": true,
+        "button": [
+          "Đang xử lý..."
+        ]
+      },
+      "url": "http://localhost:5173/checkout",
+      "finishedAt": "2026-11-10T10:13:10.718Z"
+    },
+    {
+      "id": "GUI-065",
+      "startedAt": "2026-11-10T10:13:10.814Z",
+      "platform": "android-chrome",
+      "status": "Passed",
+      "actual": {
+        "status": 200,
+        "message": [
+          "Thanh toán thành công!"
+        ]
+      },
+      "url": "http://localhost:5173/checkout",
+      "finishedAt": "2026-11-10T10:13:12.195Z"
+    },
+    {
+      "id": "GUI-066",
+      "startedAt": "2026-11-10T10:13:12.268Z",
+      "platform": "android-chrome",
+      "status": "Failed",
+      "actual": {
+        "status": 200,
+        "rows": 1,
+        "body": "Giỏ Hàng\nSản phẩm\tGiá\tSố lượng\tThành tiền\tThao tác\niPhone 15 Pro Max\t30,000,000 ₫\t1\t30,000,000 ₫\tXóa\nTổng tạm tính: 30,000,000 ₫\n← Mua tiếp\nTiến hành thanh toán"
+      },
+      "screenshot": "evidence/screenshots/android-chrome/GUI-066.png",
+      "url": "http://localhost:5173/cart",
+      "finishedAt": "2026-11-10T10:13:14.416Z"
+    },
+    {
+      "id": "GUI-067",
+      "startedAt": "2026-11-10T10:13:14.510Z",
+      "platform": "android-chrome",
+      "status": "Passed",
+      "actual": {
+        "status": 200,
+        "url": "http://localhost:5173/"
+      },
+      "url": "http://localhost:5173/",
+      "finishedAt": "2026-11-10T10:13:15.917Z"
+    }
+  ],
+  "rechecks": [
+    {
+      "id": "GUI-015",
+      "initial": {
+        "id": "GUI-015",
+        "startedAt": "2026-11-10T10:11:57.745Z",
+        "platform": "android-chrome",
+        "status": "Blocked",
+        "actual": "locator.click: Timeout 4500ms exceeded.\nCall log:\n\u001b[2m  - waiting for getByRole('button', { name: 'Sign In' })\u001b[22m\n\u001b[2m    - locator resolved to <button tabindex=\"1\" type=\"submit\" class=\"w-full bg-blue-600 text-white py-2 rounded hover:bg-blue-700\">Sign In</button>\u001b[22m\n\u001b[2m  - attempting click action\u001b[22m\n\u001b[2m    - waiting for element to be visible, enabled and stable\u001b[22m",
+        "url": "http://localhost:5173/login",
+        "finishedAt": "2026-11-10T10:12:02.820Z"
+      },
+      "rerun": {
+        "id": "GUI-015",
+        "startedAt": "2026-11-10T10:13:33.199Z",
+        "platform": "android-chrome",
+        "status": "Passed",
+        "actual": [
+          "Áp dụng",
+          "Xác Nhận Thanh Toán"
+        ],
+        "url": "http://localhost:5173/checkout",
+        "finishedAt": "2026-11-10T10:13:34.473Z"
+      }
+    }
+  ],
+  "connection": "Physical Android via USB, adb reverse tcp:5173 and tcp:3000, Chrome DevTools Protocol",
+  "testDriver": "Codex via Playwright 1.65.0"
+}
