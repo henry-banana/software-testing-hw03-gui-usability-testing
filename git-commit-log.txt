@@ -1,3 +1,19 @@
+commit aa6e2f019440068ac70a0589719b1e4a7edbad74
+Author:     Duong Thai Hoa Tong <145743624+henry-banana@users.noreply.github.com>
+AuthorDate: 2026-11-10T23:38:51+07:00
+Commit:     Duong Thai Hoa Tong <145743624+henry-banana@users.noreply.github.com>
+CommitDate: 2026-11-10T23:38:51+07:00
+
+    docs(hw03): add published agent skills demo
+
+commit 59aeaae1cd379b01a5d86fed00c4588d420bc74b
+Author:     Duong Thai Hoa Tong <145743624+henry-banana@users.noreply.github.com>
+AuthorDate: 2026-11-10T23:22:58+07:00
+Commit:     Duong Thai Hoa Tong <145743624+henry-banana@users.noreply.github.com>
+CommitDate: 2026-11-10T23:22:58+07:00
+
+    docs(hw03): refresh submission Git log after PDF export
+
 commit 37613949e52ffea5040c879f169f1f8004579dff
 Author:     Duong Thai Hoa Tong <145743624+henry-banana@users.noreply.github.com>
 AuthorDate: 2026-11-10T23:22:58+07:00
