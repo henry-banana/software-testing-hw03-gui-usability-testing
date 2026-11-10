@@ -1,5 +1,114 @@
-HW03 C1 commit history
-Snapshot through 7386d70d117ce7b92559abfe5c776ae60e91ef4c
+commit 0b2b6bef5f04da888600ebb9e1e181448b84c9e2
+Author:     Duong Thai Hoa Tong <145743624+henry-banana@users.noreply.github.com>
+AuthorDate: 2026-11-10T23:06:23+07:00
+Commit:     Duong Thai Hoa Tong <145743624+henry-banana@users.noreply.github.com>
+CommitDate: 2026-11-10T23:06:23+07:00
+
+    docs(hw03): finalize report self-assessment and AI appendices
+
+commit 1329d46e8d3210d678fb0ed124178595d975bd7b
+Author:     Duong Thai Hoa Tong <145743624+henry-banana@users.noreply.github.com>
+AuthorDate: 2026-11-10T23:06:23+07:00
+Commit:     Duong Thai Hoa Tong <145743624+henry-banana@users.noreply.github.com>
+CommitDate: 2026-11-10T23:06:23+07:00
+
+    docs(hw03): document agent skills and demo video index
+
+commit a00a0650bdbe39ad1e7ca1b92b9b138589482649
+Author:     Duong Thai Hoa Tong <145743624+henry-banana@users.noreply.github.com>
+AuthorDate: 2026-11-10T23:06:23+07:00
+Commit:     Duong Thai Hoa Tong <145743624+henry-banana@users.noreply.github.com>
+CommitDate: 2026-11-10T23:06:23+07:00
+
+    test(hw03): reconcile SUS responses and study order outcomes
+
+commit 2e39b1d02e3300f3d9c81b61147ad8c4d86c1110
+Author:     Duong Thai Hoa Tong <145743624+henry-banana@users.noreply.github.com>
+AuthorDate: 2026-11-10T23:06:22+07:00
+Commit:     Duong Thai Hoa Tong <145743624+henry-banana@users.noreply.github.com>
+CommitDate: 2026-11-10T23:06:22+07:00
+
+    docs(hw03): document verified usability evidence for P07
+
+commit 9afb64e28936e19b23ab208e95fbd6046d131cbc
+Author:     Duong Thai Hoa Tong <145743624+henry-banana@users.noreply.github.com>
+AuthorDate: 2026-11-10T23:06:22+07:00
+Commit:     Duong Thai Hoa Tong <145743624+henry-banana@users.noreply.github.com>
+CommitDate: 2026-11-10T23:06:22+07:00
+
+    docs(hw03): document verified usability evidence for P06
+
+commit 7a401541d19fa9e5df57b764ad0d39487beb50ec
+Author:     Duong Thai Hoa Tong <145743624+henry-banana@users.noreply.github.com>
+AuthorDate: 2026-11-10T23:06:22+07:00
+Commit:     Duong Thai Hoa Tong <145743624+henry-banana@users.noreply.github.com>
+CommitDate: 2026-11-10T23:06:22+07:00
+
+    docs(hw03): document verified usability evidence for P05
+
+commit d6f4da848c1181e90fce92992cfd0d2502705ea9
+Author:     Duong Thai Hoa Tong <145743624+henry-banana@users.noreply.github.com>
+AuthorDate: 2026-11-10T23:06:22+07:00
+Commit:     Duong Thai Hoa Tong <145743624+henry-banana@users.noreply.github.com>
+CommitDate: 2026-11-10T23:06:22+07:00
+
+    docs(hw03): document verified usability evidence for P04
+
+commit c811b526dff83292ed86e99315f98d9d1e002da4
+Author:     Duong Thai Hoa Tong <145743624+henry-banana@users.noreply.github.com>
+AuthorDate: 2026-11-10T23:06:22+07:00
+Commit:     Duong Thai Hoa Tong <145743624+henry-banana@users.noreply.github.com>
+CommitDate: 2026-11-10T23:06:22+07:00
+
+    docs(hw03): document verified usability evidence for P03
+
+commit e474891b031c49cf82192e91d7c2a23ab5c0d766
+Author:     Duong Thai Hoa Tong <145743624+henry-banana@users.noreply.github.com>
+AuthorDate: 2026-11-10T23:06:21+07:00
+Commit:     Duong Thai Hoa Tong <145743624+henry-banana@users.noreply.github.com>
+CommitDate: 2026-11-10T23:06:21+07:00
+
+    docs(hw03): document verified usability evidence for P02
+
+commit 33be4d316c548bc8e5ed48d4236f2472e921711c
+Author:     Duong Thai Hoa Tong <145743624+henry-banana@users.noreply.github.com>
+AuthorDate: 2026-11-10T23:06:21+07:00
+Commit:     Duong Thai Hoa Tong <145743624+henry-banana@users.noreply.github.com>
+CommitDate: 2026-11-10T23:06:21+07:00
+
+    docs(hw03): document verified usability evidence for P01
+
+commit 7f0eee8ce733a44ca8283786afeae6019ac1312c
+Author:     Duong Thai Hoa Tong <145743624+henry-banana@users.noreply.github.com>
+AuthorDate: 2026-11-10T23:06:21+07:00
+Commit:     Duong Thai Hoa Tong <145743624+henry-banana@users.noreply.github.com>
+CommitDate: 2026-11-10T23:06:21+07:00
+
+    docs(hw03): record usability protocol and technical preflight
+
+commit dc3d1dbebeb13a2f5e3e4c5a87e8698e94f5a34d
+Author:     Duong Thai Hoa Tong <145743624+henry-banana@users.noreply.github.com>
+AuthorDate: 2026-11-10T23:06:21+07:00
+Commit:     Duong Thai Hoa Tong <145743624+henry-banana@users.noreply.github.com>
+CommitDate: 2026-11-10T23:06:21+07:00
+
+    test(hw03): record real Android execution and group issue evidence
+
+commit 67ace1ae32d290f951f33df71abf62e1443fd615
+Author:     Duong Thai Hoa Tong <145743624+henry-banana@users.noreply.github.com>
+AuthorDate: 2026-11-10T23:06:20+07:00
+Commit:     Duong Thai Hoa Tong <145743624+henry-banana@users.noreply.github.com>
+CommitDate: 2026-11-10T23:06:20+07:00
+
+    docs(hw03): organize C1 checklist and remove working scaffolds
+
+commit 7d7c45337ac035cb0df86f1071f0b925b014654e
+Author:     Duong Thai Hoa Tong <145743624+henry-banana@users.noreply.github.com>
+AuthorDate: 2026-11-10T02:55:43+07:00
+Commit:     Duong Thai Hoa Tong <145743624+henry-banana@users.noreply.github.com>
+CommitDate: 2026-11-10T02:55:43+07:00
+
+    docs(hw03): export verified C1 commit history
 
 commit 7386d70d117ce7b92559abfe5c776ae60e91ef4c
 Author:     Duong Thai Hoa Tong <145743624+henry-banana@users.noreply.github.com>
