@@ -11,4 +11,4 @@
 | GUI Checklist | [Skill](.agents/skills/gui-checklist/SKILL.md), [kịch bản demo Checkout](.agents/skills/gui-checklist/references/demo.md), [Issue #238](https://github.com/tkob-team/eshop-sut/issues/238). |
 | Moderated Usability | [Skill](.agents/skills/moderated-usability/SKILL.md), [kịch bản demo](.agents/skills/moderated-usability/references/demo.md), [phân tích SUS](usability/analysis.md). |
 
-**LINK DEMO SKILL. Sinh viên bổ sung URL YouTube tại đây.**
+[Video demo Agent Skills HW03](https://youtu.be/_hZwG7ia6PY).

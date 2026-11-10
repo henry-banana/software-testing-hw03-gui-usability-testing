@@ -32,7 +32,7 @@
 | Khảo sát WebKit Windows | 67 lượt, 31 Passed và 36 Failed |
 | Số điều kiện lỗi | 36 trên repo nhóm, gồm 19 Issue C1 và 17 điều kiện trùng Issue đã có |
 | Dữ liệu usability | 7 người thực hiện luồng theo xác nhận của sinh viên. Có 7 phiếu hợp lệ và 7 đơn lưu. SUS trung bình 55,0/100. |
-| Video demo Agent Skills | Xem [Video demo](Video_Links.md) |
+| Video demo Agent Skills | [YouTube](https://youtu.be/_hZwG7ia6PY) và [chỉ mục video](Video_Links.md) |
 
 [Test summary theo IA và màn hình](reports/c1-test-summary.md), [Bug index](bugs/bug-reports.md), [Đối chiếu GitHub Issues](evidence/github-issues/README.md), [Git log](git-commit-log.txt).
 
@@ -43,5 +43,5 @@
 | 1 | GUI checklist, thực thi và báo lỗi | 30 | 30 | [67 mục, kết quả, 36 điều kiện lỗi](reports/c1-test-summary.md). |
 | 2 | Kịch bản usability, 7 buổi và phân tích | 40 | 40 | [7 phiếu SUS, dữ liệu đơn và video](usability/README.md). [Phạm vi bằng chứng pilot](usability/pilot.md). |
 | 3 | Cross-browser và cross-platform trên ít nhất 3 nền tảng | 20 | 20 | [201 lượt trên 3 nền tảng](cross-platform/README.md). |
-| 4 | Agent Skills | 10 | 10 | Hai skill và kết quả đối chiếu. Điểm tự chấm tính với [link demo](Video_Links.md) được bổ sung. |
+| 4 | Agent Skills | 10 | 10 | Hai skill, kết quả đối chiếu và [video demo](https://youtu.be/_hZwG7ia6PY). |
 | | Tổng tự đánh giá | 100 | 100 | Điểm tự đánh giá của sinh viên. |

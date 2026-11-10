@@ -201,3 +201,16 @@ Công cụ OpenAI Codex và PyMuPDF. Ghi nhận khoảng 23:22, UTC+07:00.
 
 - Dùng lại đúng ảnh chữ ký đã có trong ba biểu mẫu HW02 theo yêu cầu của sinh viên.
 - Xuất [báo cáo chính](../23120262_Report.pdf) và bản PDF của AI-02, AI-03, AI-05. Đối chiếu chữ ký trong từng ô, số trang và link Task 2.
+
+## 2026-11-10 - Gắn video demo và hoàn thiện gói nộp
+
+Công cụ OpenAI Codex, Git và Python. Ghi nhận khoảng 23:38, UTC+07:00.
+
+### Prompt
+
+> Add link này vào và hoàn thiện bài nộp [https://youtu.be/\_hZwG7ia6PY](https://youtu.be/_hZwG7ia6PY)
+
+### Output
+
+- Gắn [video demo Agent Skills](https://youtu.be/_hZwG7ia6PY) trong README và [Video Links](../Video_Links.md).
+- Cập nhật Git log, kiểm danh mục file và đóng gói hồ sơ Moodle theo điểm tự chấm đã ghi.
