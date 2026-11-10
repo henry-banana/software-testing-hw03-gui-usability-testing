@@ -1,0 +1,4 @@
+interface:
+  display_name: "Moderated Usability"
+  short_description: "Chuẩn bị, điều phối và chấm phiên usability"
+  default_prompt: "Dùng $moderated-usability để soạn kịch bản, chốt tiêu chí hoàn thành và kiểm phiếu SUS."

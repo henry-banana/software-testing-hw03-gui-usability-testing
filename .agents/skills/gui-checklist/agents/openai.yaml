@@ -1,0 +1,4 @@
+interface:
+  display_name: "GUI Checklist"
+  short_description: "Thiết kế, chạy và đối chiếu GUI checklist"
+  default_prompt: "Dùng $gui-checklist để rà toàn bộ ca Checkout và đối chiếu bằng chứng trên ba nền tảng."

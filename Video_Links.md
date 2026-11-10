@@ -1,10 +1,14 @@
-# Video demo HW03
+# Video HW03
 
-Demo Agent Skill GUI trên Checkout. Video trình bày cách chọn FR-08, FR-09 và FR-22, đọc checklist, thực thi các ca đại diện, đối chiếu nhóm Checkout và kiểm tra bằng chứng bug.
+## Task 2
 
-| Mục | Trạng thái |
+[Đánh giá khả dụng luồng mua hàng và áp dụng mã giảm giá trên EShop](https://youtu.be/FxEnlF9xup0). Video ghi màn hình do sinh viên cung cấp để người chấm đối chiếu với [hồ sơ Task 2](usability/README.md).
+
+## Task 4
+
+| Nội dung demo | Bằng chứng |
 |---|---|
-| Video cục bộ | demo/HW03_C1_Checkout_Demo.mp4 trong bộ bàn giao |
-| YouTube | Chờ sinh viên tải video lên và điền URL |
+| GUI Checklist | [Skill](.agents/skills/gui-checklist/SKILL.md), [kịch bản demo Checkout](.agents/skills/gui-checklist/references/demo.md), [Issue #238](https://github.com/tkob-team/eshop-sut/issues/238). |
+| Moderated Usability | [Skill](.agents/skills/moderated-usability/SKILL.md), [kịch bản demo](.agents/skills/moderated-usability/references/demo.md), [phân tích SUS](usability/analysis.md). |
 
-[Skill GUI](.agents/skills/gui-checklist/SKILL.md), [Checklist C1](tests/c1-checklist.md), [Bug index](bugs/bug-reports.md).
+**LINK DEMO SKILL. Sinh viên bổ sung URL YouTube tại đây.**
