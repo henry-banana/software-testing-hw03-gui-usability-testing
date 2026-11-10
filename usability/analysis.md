@@ -6,6 +6,15 @@ Sinh viên xác nhận đã cấp tài khoản cho bảy người thực hiện 
 
 Dùng dữ liệu đơn và lượt sử dụng coupon từ SQLite của môi trường study để kiểm tra kết quả lưu. Hai bảng liên kết qua tài khoản demo. Khi so thứ tự sự kiện, đổi thời gian SQLite từ UTC sang UTC+07:00. File Excel không ghi múi giờ, nên giờ trong form được đọc theo giờ địa phương của study. SQLite lưu tổng và trạng thái đơn, còn lượt dùng mã nằm ở bảng riêng. Dữ liệu này xác minh có đơn và có dùng mã trên cùng tài khoản. Dữ liệu chi tiết sản phẩm, số lượng, thao tác, lời điều phối và việc người tham gia nhận ra thông báo cần quan sát trực tiếp. [Dữ liệu đơn và coupon](../evidence/usability/study-orders.json), [phản hồi SUS theo mã](responses.csv), [video Task 2](https://youtu.be/FxEnlF9xup0).
 
+## Mức bao phủ bằng chứng và consent
+
+| Kiểm tra | Kết quả |
+|---|---|
+| Ghép dữ liệu | Hai form khớp đủ bảy mã. 70 giá trị trong CSV khớp từng câu của Form 2. |
+| Ngoài lớp và lĩnh vực | Bảy người tự khai ngoài lớp. Năm người ngoài IT hoặc testing, hai người trong lĩnh vực. |
+| Kinh nghiệm bán hàng, quản lý cửa hàng hoặc đơn | Hai người chưa từng, năm người có ít kinh nghiệm theo Form 1. |
+| Lựa chọn ghi | Năm người đồng ý ghi màn hình, bốn người đồng ý ghi giọng nói, ba người đồng ý ghi khuôn mặt. Số phiếu đồng ý không dùng để suy ra số phiên thực tế xuất hiện trong video. |
+
 ## Kết quả từng phiên
 
 | Phiên | Đơn demo | Mã đã dùng | Tổng lưu, đồng | Đối chiếu ngân sách | SUS |

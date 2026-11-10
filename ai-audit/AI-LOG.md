@@ -14,7 +14,7 @@ Công cụ: Codex. Thời gian ghi nhận trong phiên: 02:19 đến 02:25, UTC+
 
 ### Output
 
-- Danh sách công việc trong tài liệu làm việc, [README](../README.md) và [khung báo cáo](../23120262_Report.md).
+- Danh sách công việc trong tài liệu làm việc, [README](../README.md) và [báo cáo](../23120262_Report.md).
 - Hướng dẫn môi trường trong tài liệu làm việc và [script khởi chạy backend](https://github.com/henry-banana/software-testing-hw03-gui-usability-testing/blob/7d7c453/scripts/start-backend.ps1).
 - [Mẫu Excel](../checklist/GUI_Checklist.xlsx), mẫu ghi nhận usability trong tài liệu làm việc và [hướng dẫn lưu bằng chứng](../evidence/README.md).
 - Kết quả smoke test HTTP của Codex: API trả 5 sản phẩm, web trả HTTP 200 và checksum SQLite gốc khớp.
@@ -66,8 +66,8 @@ Công cụ Codex. Thời gian đọc và chỉnh tài liệu khoảng 16:06 đ�
 ### Output
 
 - Tài liệu làm việc về cấu trúc và nguồn, checklist công việc, hướng dẫn chạy SUT và danh mục gói nộp.
-- [Khung ghi Task 2](../usability/README.md), [khung kết quả P3](../cross-platform/README.md), mẫu bug trong tài liệu làm việc và [phần giải thích các mục bổ sung](../checklist/c1-checklist.md).
-- Dùng workbook hiện có ở thư mục gốc. Các lượt C1 trước đó được giữ làm bằng chứng và tách khỏi phần mới chờ điền.
+- [Hồ sơ Task 2](../usability/README.md), [kết quả P3](../cross-platform/README.md), mẫu bug trong tài liệu làm việc và [phần giải thích các mục bổ sung](../checklist/c1-checklist.md).
+- Dùng workbook hiện có ở thư mục gốc. Các lượt C1 trước đó được giữ làm bằng chứng của giai đoạn thực thi.
 
 - Smoke test theo SETUP trả HTTP 200 cho web và API. API có 5 sản phẩm seed. SQLite gốc khớp từng byte.
 
@@ -173,3 +173,31 @@ Sinh viên xác nhận bảy người đã dùng bảy tài khoản và cung c�
 - [Hồ sơ Task 2](../usability/README.md) dẫn video, 70 phản hồi và dữ liệu SQLite. Smoke test kỹ thuật được tách khỏi bảy phiên chính thức.
 - Ba mẫu AI được điền theo cấu trúc môn. Codex hỗ trợ viết và biên tập phần AI Critique. [Phần AI trong báo cáo](../23120262_Report.md#phụ-lục-ai).
 - [Video Task 4](../Video_Links.md) có một vị trí bổ sung URL. Mẫu công việc được tách ra khỏi hồ sơ nộp.
+
+
+## 2026-11-10 - Rà bản Markdown trước PDF
+
+Công cụ OpenAI Codex, Python và GitHub CLI. Ghi nhận khoảng 23:13, UTC+07:00.
+
+### Prompt
+
+> Làm hết toàn bộ đi, tới đoạn pdf thì t duyệt.
+
+### Output
+
+- Đối chiếu workbook với log, Notes, ảnh và Issue của 67 mục trên bốn lượt, gồm ba môi trường chính và lượt WebKit khảo sát. GitHub trả 36 Issue đều có ảnh trong nội dung.
+- Đối chiếu 70 giá trị SUS từ Form 2 với CSV, chạy lại script chấm, và đọc các lựa chọn ghi trong Form 1 theo mã.
+- [Báo cáo chính](../23120262_Report.md) giải thích cách xác nhận Failed, nguồn dữ liệu theo từng phiên và cách xếp mức ảnh hưởng. [AI-02](<[AI-02] - FIT@HCMUS - AI Audit Report_Vn.md>) phân biệt đầu ra ban đầu với phần chỉnh sửa.
+
+## 2026-11-10 - Xác nhận chữ ký và xuất PDF
+
+Công cụ OpenAI Codex và PyMuPDF. Ghi nhận khoảng 23:22, UTC+07:00.
+
+### Prompt
+
+> Cái chữ ký ở mấy file kia thì lấy lại như bên hw02 vậy đi, xong rồi thì xuất pdf lại toàn bộ, cập nhật git log và chờ t update video demo rồi mới zip
+
+### Output
+
+- Dùng lại đúng ảnh chữ ký đã có trong ba biểu mẫu HW02 theo yêu cầu của sinh viên.
+- Xuất [báo cáo chính](../23120262_Report.pdf) và bản PDF của AI-02, AI-03, AI-05. Đối chiếu chữ ký trong từng ô, số trang và link Task 2.

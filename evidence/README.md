@@ -16,4 +16,4 @@
 
 - Hai workbook gốc của Form 1 và Form 2 được lưu cùng nhau tại `hw03/.local/usability/evidence/`. [Phản hồi SUS theo mã](../usability/responses.csv) có 7 phiếu và 70 câu trả lời.
 - [Dữ liệu đơn và lượt dùng coupon](usability/study-orders.json) lấy từ SQLite của môi trường study và chỉ giữ dữ liệu theo mã demo.
-- Bảng liên hệ đã che số nằm tại `hw03/.local/usability/participants-moodle.md`. [Hồ sơ Task 2](../usability/README.md), [video Task 2](https://youtu.be/FxEnlF9xup0).
+- Bảng liên hệ đã che số nằm tại `hw03/.local/usability/participants-moodle.md`. Bản Moodle dùng bảng này cùng Form 2 trong thư mục bằng chứng riêng. [Hồ sơ Task 2](../usability/README.md), [video Task 2](https://youtu.be/FxEnlF9xup0).

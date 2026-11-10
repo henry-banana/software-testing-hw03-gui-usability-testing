@@ -2,14 +2,14 @@
 
 | Trường | Nội dung |
 |---|---|
-| Người điều phối và ngày | Tống Dương Thái Hòa. Ghi ngày thực tế theo phiên. |
+| Người điều phối và ngày | Tống Dương Thái Hòa. Dữ liệu hai form và study ghi ngày 10/11/2026. |
 | SUT | EShop web, baseline `85af3ba875c88283615e22cb108f13e2fccaf0e9`. Phiên bản study dùng cùng catalog và luồng mua hàng, với API cùng origin và giới hạn các thao tác ngoài phiên. |
-| Flow | Tìm sản phẩm, chọn đúng một chiếc, dùng mã giảm giá và hoàn tất đơn demo. Cần đối chiếu flow với nhóm trước phiên chính thức. |
+| Flow | Tìm sản phẩm, chọn đúng một chiếc, dùng mã giảm giá và hoàn tất đơn demo. Hồ sơ này chỉ phân tích luồng mua hàng. |
 | Người dùng mục tiêu | Người từng mua hoặc có nhu cầu mua hàng trực tuyến, ngoài lớp CSC13003. Tuyển 7 người thật cho phiên chính thức và một người chạy pilot trước. |
 | Mục tiêu | Quan sát khả năng tìm đúng món, xác nhận số lượng và giá, hiểu phản hồi mã giảm giá và nhận biết trạng thái đặt đơn. |
 | Điểm bắt đầu và fixture | Mỗi phiên dùng một tài khoản demo riêng. Mở trang bằng cửa sổ riêng tư, đăng nhập trước khi bắt đầu tính giờ và mở Trang chủ với giỏ trống. Đưa mã giảm giá cùng nhiệm vụ. |
 | Thiết bị và reset | Ưu tiên Chrome trên máy tính. Ghi thiết bị và browser thật. Đóng cửa sổ riêng tư sau mỗi phiên. Dùng tài khoản tiếp theo và xác nhận giỏ trống. |
-| Thời lượng | Dự kiến 10 đến 15 phút mỗi phiên. Điều chỉnh sau pilot. |
+| Thời lượng | Dự kiến 10 đến 15 phút mỗi phiên theo quy trình. Bộ dữ liệu hiện có không đủ để tổng hợp thời lượng thực tế theo phiên. |
 | Phiên bản | V1 dùng làm kịch bản cơ sở. Luồng VIP100 đã chạy thử kỹ thuật. |
 
 ## Kịch bản đọc cho người tham gia
@@ -32,7 +32,7 @@
 | Hoàn thành có trợ giúp | Đạt đúng kết quả sau khi người điều phối chỉ vị trí hoặc nói cụ thể bước tiếp theo. |
 | Chưa hoàn thành | Sai sản phẩm, số lượng, tổng vượt ngân sách, chưa thấy xác nhận hoặc bỏ cuộc. Ghi trạng thái cuối và lý do quan sát được. |
 
-Giá và kết quả chuẩn ở đây dùng để đối chiếu nội bộ. Mỗi phiên lưu mã P01 đến P07, fixture, thời lượng, điểm vướng, hỗ trợ và phản hồi thật.
+Giá và kết quả chuẩn ở đây dùng để đối chiếu nội bộ. Hồ sơ dùng mã P01 đến P07. Phản hồi phiếu và kết quả lưu được trình bày tách riêng. Thời lượng và hỗ trợ theo phiên được ghi nhận khi có nguồn trực tiếp.
 
 ## Đối chiếu sau thu thập
 

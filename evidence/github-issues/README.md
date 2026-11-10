@@ -1,6 +1,6 @@
 # Bằng chứng GitHub Issues C1
 
-19 Issue C1 được kiểm tra lại trên repo nhóm tkob-team/eshop-sut. Ảnh bên dưới chụp tiêu đề và phần Evidence trên trang Issue mới. Ảnh công khai dùng dữ liệu demo.
+Kiểm tra ngày 10/11/2026 qua GitHub API trên repo nhóm tkob-team/eshop-sut cho thấy 36 Issue trong bug index đều có ảnh trong nội dung, gồm 19 Issue C1 và 17 Issue đã có. Bảng bên dưới lưu ảnh tiêu đề và phần Evidence của 19 Issue C1. Ảnh công khai dùng dữ liệu demo. [Bug index đủ 36 mã](../../bugs/bug-reports.md).
 
 | Finding | Issue nhóm | Ảnh đính kèm | Trang Issue | Evidence | Hồ sơ cũ |
 |---|---|---|---|---|---|
